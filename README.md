@@ -2,6 +2,8 @@
 This repo is aggregated guide for preparation to Devops/SRE engineer interview
 #### If you want to thank the author https://www.buymeacoffee.com/mikonoid
 
+#### AWS exam Solutions Architect A ssociate preparation and simulator https://github.com/mikonoid/aws-solutions-architect-associate
+
 ## Linux
 
 <details>
